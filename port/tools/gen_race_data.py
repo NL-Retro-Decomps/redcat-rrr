@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """Write port/orig/rrr_data.c: what RRR.EXE's modules share but none of its decompiled source files defines. In
 the original build the linker places these by address (tools/link/); here they get their
 starting values from the program's data.

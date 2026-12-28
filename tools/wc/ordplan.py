@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """ordplan.py: which edits of a function's conflict list would make it match? (wcc386 10.5, register sort 0)
 
 usage: ordplan.py SRC.c FUNC WORKDIR [JOBS] [GOOD.txt]

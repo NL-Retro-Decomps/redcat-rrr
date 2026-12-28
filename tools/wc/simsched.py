@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """simsched.py: replay Watcom's instruction scheduler (the -or pass; Open Watcom's
 bld/cg/c/inssched.c, which descends from 10.x) on one basic block of an unscheduled compile.
 

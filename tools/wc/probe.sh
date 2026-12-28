@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # probe.sh: score C variants of one function in one compile (wraps variants.py).
 #
 #   tools/wc/probe.sh VARIANTS.C 0xADDR 0xEND NAME [NAME...]

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """left_of 0x1401d variable-reuse shapes (2026-12-10): ownatural.py finds 8 EXACT (fDEYXRd etc.), all MATCH in 10.5."""
 """left_of 0x1401d shapes swept with owsweep.py on 2026-12-10 (none gives the game's bytes under any order)."""
 SIG = "int left_of(int x1, int y1, int x2, int y2, int x3, int y3)\n{\n"

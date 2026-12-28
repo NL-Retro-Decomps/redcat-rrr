@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """modcarve.py: carve an LE program with Watcom debug info into one OMF object per original module.
 
 usage: modcarve.py EXE OUTDIR [--obj FILE.OBJ=MODULE ...] [--try FILE.OBJ=MODULE ...] [--lib LIB ...]

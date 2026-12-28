@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """libplace.py: the library modules that can be linked as themselves in place of their blob range.
 
 usage: libplace.py OUTDIR LIB ...      prints `--obj OUTDIR/<lib>_<module>.OBJ@<addr> ... --lib LIB ...`

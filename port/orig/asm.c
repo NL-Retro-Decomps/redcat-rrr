@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 /* The original's assembly and inline machine code, in C. */
 
 /* src/lib/cpy.asm: a w x h picture to dst, a buffer `pitch` wide; colour 0xff is transparent */

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """slotmap.py RRR:REKEN:LEN ...: for each pair (RRR address, REKEN address, length), align a RRR function with REKEN's copy instruction by
 instruction and print each differing 32-bit operand: RRR value -> REKEN symbol+off (wdbg globals)."""
 import bisect, os, sys

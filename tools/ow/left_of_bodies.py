@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """left_of 0x1401d shapes swept with owsweep.py on 2026-12-10 (none gives the game's bytes under any order)."""
 SIG = "int left_of(int x1, int y1, int x2, int y2, int x3, int y3)\n{\n"
 GAME = bytes.fromhex('5689c68b4424082b54240c29d80fafd08b5c240c2b74240829cb89f00fafc329c285d20f9fc00fb6c05ec20800')

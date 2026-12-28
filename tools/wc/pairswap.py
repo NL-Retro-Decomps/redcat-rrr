@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """pairswap.py: try every in-place swap of two same-type local declarations of a near miss.
 
 usage: pairswap.py SRC.c FUNC [--rounds N] [--jobs N]

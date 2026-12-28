@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 /* RAD's Smacker player as src/lib/smacker.c calls it, on the port's own decoder (src/smacker.c). The original's
    library is not decompiled: what its calls do is read off the wrapper that uses them. */
 #include <stdint.h>

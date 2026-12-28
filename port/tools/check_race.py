@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """Race the port against RRR.EXE's own machine code, picture by picture.
 
 usage: check_race.py [options] <race_trace program> <new out dir>

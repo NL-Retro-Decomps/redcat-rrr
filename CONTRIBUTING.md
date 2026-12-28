@@ -42,7 +42,8 @@ LIKELY or SPECULATIVE) and the address or experiment it rests on.
 ## Pull requests
 
 Fork the repository, make a branch from `main` and open a pull request. CI builds the port for Linux and the web and runs
-`tools/lint.sh`. By opening it you agree to publish your contribution under the [MIT license](LICENSE).
+`tools/lint.sh`. By opening it you agree to publish your contribution under the [GNU General Public License, version 3 or later](LICENSE)
+with the section 7(b) attribution term in [NOTICE.md](NOTICE.md).
 
 AI assistants are welcome: [AGENTS.md](AGENTS.md) has their instructions. You stay responsible for the result, so check it yourself and
 say in the description that one helped.

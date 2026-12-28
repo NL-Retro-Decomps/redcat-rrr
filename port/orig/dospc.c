@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 /* The PC the original programs run on: the clock, the keyboard and Sound Blaster at the level of
    their ports and interrupts, and the few Fastgraph and DOS extender functions the game's
    libraries call. The original keyboard handler (src/lib/int9v2.c) and sound mixer

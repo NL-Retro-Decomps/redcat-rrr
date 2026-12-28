@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # Compile C with Watcom C/C++ 10.5 under Wine (the game's compiler, docs/COMPILER.md).
 #
 #   tools/wc/wcc.sh SRCDIR FILE.C [wcc386 options]
@@ -7,7 +10,7 @@
 # object is newer than the start of this run. WC=<dir> picks another install (default
 # .work/watcom/dos/C/WATCOM); WCC=WPP386 picks another compiler.
 set -eu
-[ $# -ge 2 ] || { sed -n 2,9p "$0"; exit 2; }
+[ $# -ge 2 ] || { sed -n 5,12p "$0"; exit 2; }
 root=$(cd "$(dirname "$0")/../.." && pwd)
 wc=$(cd "${WC:-$root/.work/watcom/dos/C/WATCOM}" && pwd); src=$(cd "$1" && pwd); file=$2; shift 2
 base=${file%.*}

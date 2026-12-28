@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """scratch.py: the game's code for one function as decomp.me target assembly.
 
 usage: scratch.py PROG NAME 0xADDR OURS.OBJ OUTDIR

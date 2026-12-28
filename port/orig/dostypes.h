@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 /* The two structs both the original code (through watcom.h) and dosfile.c use. */
 #ifndef RC_DOSTYPES_H
 #define RC_DOSTYPES_H

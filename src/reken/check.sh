@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # Compile REKEN.EXE's own modules (src/reken/*.c, sharing src/reken/reken.h) with the game's compiler
 # and options (Watcom C/C++ 10.5, -3r -s -ox; MATCHING.md) and compare every function, fixup target
 # and data segment with REKEN.EXE, at the addresses its own debug info gives

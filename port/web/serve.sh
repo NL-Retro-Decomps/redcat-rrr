@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # Serve port/web/out at http://localhost:8080/game.html
 #   serve.sh [port] [network]    e.g. serve.sh 8080 192.168.1.0/24
 # Without a network only this computer can open it; with one, that network can too, and nobody else.

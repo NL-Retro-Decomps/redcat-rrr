@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # Build the WebAssembly game (port/web/out/): game.html is the whole game, and every program has a page of its own.
 # The C sources are the desktop port's own.
 #
@@ -69,4 +72,8 @@ page game       # all of them, as MOTOR.EXE runs them
 
 # the page's stylesheet, fonts, favicons and box cover (shell.html links them)
 cp -R "$HERE/site/." "$HERE/programs.js" "$HERE/touch.js" "$OUT/"
+# license and attribution notices (bundled with every web build)
+cp "$ROOT/LICENSE" "$ROOT/NOTICE.md" "$OUT/"
+mkdir -p "$OUT/LICENSES"
+cp "$ROOT/LICENSES/MIT.txt" "$OUT/LICENSES/"
 echo "built $OUT/game.html"

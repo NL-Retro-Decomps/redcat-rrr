@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """psweep.py: score declaration orders of one function in parallel, in place in its src/ module
 (inplace.py's scoring, 8 compiles at a time in .work/psweep/<pid>/; about 0.11 s an order).
 

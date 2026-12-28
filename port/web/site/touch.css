@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 /* The buttons for a touch screen beside the game (touch.js), in the bevelled look of port.css. */
 
 .pad { display: none; }

@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 /* The play page of a web port, in the "Autorun" look of retrodecomps.nl and
    grachtenracer.retrodecomps.nl: the menu that opened when the game CD went
    in. Same tokens, type and bevel as those sites (retrodecomps docs/HUB.md,
@@ -193,6 +197,29 @@ footer {
   border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem;
 }
 footer p { margin: 0 0 .5rem; max-width: 52rem; }
+footer p.legal-notice {
+  margin: 0 0 .85rem; max-width: none; color: var(--ink); font-size: .92rem; line-height: 1.5;
+}
+.link-btn {
+  display: inline; min-height: 0; padding: .15rem 0; background: none; border: 0;
+  color: var(--link); font: inherit; text-decoration: underline; text-underline-offset: 2px;
+  cursor: pointer;
+}
+.link-btn:hover { background: none; text-decoration-thickness: 2px; }
+.link-btn:active { border: 0; }
+
+dialog.licence-dialog {
+  max-width: 38rem; width: calc(100% - 2rem); padding: 1.6rem 1.7rem 1.4rem;
+  background: var(--panel); color: var(--ink);
+  border: var(--bevel) solid; border-color: var(--line) var(--button-lo) var(--button-lo) var(--line);
+  box-shadow: .45rem .45rem 0 var(--drop);
+}
+dialog.licence-dialog::backdrop { background: rgba(12, 17, 32, .65); }
+dialog.licence-dialog p { margin: 0 0 .8rem; }
+dialog.licence-dialog .credit { font-weight: 600; }
+dialog.licence-dialog .muted { color: var(--muted); font-size: .95rem; }
+dialog.licence-dialog .licence-links { margin: .6rem 0 1rem; padding-left: 1.25rem; }
+dialog.licence-dialog .licence-links li { margin: .25rem 0; }
 
 /* --- Playing: the game alone on black ------------------------------------- */
 

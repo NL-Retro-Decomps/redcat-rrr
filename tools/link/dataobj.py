@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """dataobj.py: where each data-carrying module's data segments sit in RRR's data object.
 
 usage: dataobj.py [-v] TARGET ...      TARGET: a .LIB (every module) or a .OBJ

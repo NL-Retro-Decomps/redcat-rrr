@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """schedfit.py U1.OBJ X1.OBJ [U2.OBJ X2.OBJ ...]: find tie-break orders for the scheduler
 model in simsched.py that reproduce the real -ox code (X*.OBJ) from the -oeilm -s code (U*.OBJ)
 of every basic block whose instructions are the same in both. Also: failing(pairs, key), show(...)."""

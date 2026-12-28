@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """dataplace.py: the data-object address of every data segment of real objects, for blob.py --obj.
 
 usage: dataplace.py FILE.OBJ@CODEADDR ...     prints `--obj FILE.OBJ@CODEADDR,SEG=ADDR,...` per object

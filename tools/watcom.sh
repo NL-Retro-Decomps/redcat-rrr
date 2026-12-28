@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # Run a Watcom C/C++ 10.5 tool under Wine: watcom.sh wcc386 -ox -3r foo.c
 # Needs the DOSSETUP install in .work/watcom/dos/C/WATCOM (see
 # docs/COMPILER.md). The BINNT programs are stubs that load

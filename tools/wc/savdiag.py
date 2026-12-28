@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """savdiag.py: which conflict's savings, changed by a little, makes FUNC byte-identical? (wcc386 10.5, in the emulator)
 
 usage: savdiag.py SRC.c FUNC [--sort K] [--deltas -2,-1,1,2] [--pairs] [--jobs N]

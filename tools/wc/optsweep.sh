@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # optsweep.sh OUTDIR SRCFILE "fn1 fn2 ..." : compile SRCFILE (a src/ or src/lib/ module) under 34 option sets,
 # each into its own new OUTDIR/<n>/ (nothing is deleted), and print fndiff instruction diffs per function.
 # A diagnostic (MATCHING.md "Option sweep"): the game is plain -ox.

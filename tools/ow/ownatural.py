@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """ownatural.py: compile many spellings in the instrumented OW 2.0 and print, per spelling, whether its
 natural (unforced) code equals the game's bytes, and its register ranking (conflict:savings, sorted).
 

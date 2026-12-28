@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 // Buttons for a touch screen, beside the picture (below it on an upright phone). They send the scan codes of keys
 // (dospc_key in dospc.c), so the programs see a keyboard. The menus and the sums take taps on the picture itself.
 const Touch = (() => {

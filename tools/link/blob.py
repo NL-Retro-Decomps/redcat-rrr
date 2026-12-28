@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """blob.py: carve an LE program back into OMF objects that WLINK links into the same program, with
 real objects (library modules, src/ objects) in place of the ranges they fill.
 

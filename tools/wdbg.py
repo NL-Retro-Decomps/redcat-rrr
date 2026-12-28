@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """wdbg.py: decode the Watcom debug-info block (format 3.x) appended to an executable.
 
 usage: wdbg.py EXE [modules|globals|addrs|all]
