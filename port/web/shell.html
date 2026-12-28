@@ -98,9 +98,28 @@
 </main>
 
 <footer>
+  <p class="legal-notice">Based on the RedCat's Razende Rekenrace decompilation by <a href="https://github.com/NL-Retro-Decomps/redcat-rrr">NL Retro Decomps</a> · GPL-3.0, no warranty · <button id="open-licence" class="link-btn" type="button">Licence &amp; source</button></p>
   <p>Not affiliated with Davilex. No game files are hosted here: the game runs on your own copy. The box cover is Davilex's artwork, shown to identify the game.</p>
   <p><a href="https://github.com/NL-Retro-Decomps/redcat-rrr">Source code</a> · <a href="https://retrodecomps.nl/">More Dutch games at NL Retro Decomps</a> · Type: Bungee and Barlow, <a href="fonts/Bungee-OFL.txt">SIL Open Font License</a></p>
 </footer>
+
+<dialog id="licence-dialog" class="licence-dialog" aria-labelledby="h-licence">
+  <h2 id="h-licence">Licence &amp; source</h2>
+  <p class="credit">Based on the RedCat's Razende Rekenrace decompilation by NL Retro Decomps<br><a href="https://github.com/NL-Retro-Decomps/redcat-rrr">https://github.com/NL-Retro-Decomps/redcat-rrr</a></p>
+  <p>Copyright (C) 2026 The redcat-rrr contributors</p>
+  <p>This program is free software licensed under the GNU General Public License, version 3 or later (<code>GPL-3.0-or-later</code>), with an additional attribution term under GPL section 7(b). You are free to copy, modify, and redistribute it under the terms of the GPL.</p>
+  <p>This program is distributed in the hope that it will be useful, but <strong>WITHOUT ANY WARRANTY</strong>; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p>
+  <p class="muted">RedCat's Razende Rekenrace, its game data and its box cover are not covered by this license and remain the property of their rights holders (Davilex Software BV / its successors). The web fonts Barlow and Bungee stay under the SIL Open Font License (<a href="fonts/Barlow-OFL.txt">Barlow</a>, <a href="fonts/Bungee-OFL.txt">Bungee</a>).</p>
+  <ul class="licence-links">
+    <li><a href="LICENSE">GNU General Public License v3.0 (LICENSE)</a></li>
+    <li><a href="NOTICE.md">Attribution &amp; legal notice (NOTICE.md)</a></li>
+    <li><a href="https://github.com/NL-Retro-Decomps/redcat-rrr">Source code on GitHub</a></li>
+    <li><a href="LICENSES/MIT.txt">Earlier MIT License notice (LICENSES/MIT.txt)</a></li>
+  </ul>
+  <div class="row">
+    <button id="close-licence" type="button">Close</button>
+  </div>
+</dialog>
 
 <div id="stage">
   <div class="pad pad-left">
@@ -254,12 +273,29 @@
     await Module.save();
     location.reload();
   });
+  const licenceDialog = $('licence-dialog');
+  function openLicence(e) {
+    if (e) e.preventDefault();
+    if (typeof licenceDialog.showModal === 'function') licenceDialog.showModal();
+    else licenceDialog.setAttribute('open', '');
+  }
+  function closeLicence() {
+    if (typeof licenceDialog.close === 'function') licenceDialog.close();
+    else licenceDialog.removeAttribute('open');
+  }
+  $('open-licence').addEventListener('click', openLicence);
+  $('close-licence').addEventListener('click', closeLicence);
+  licenceDialog.addEventListener('click', (e) => {
+    if (e.target === licenceDialog) closeLicence();
+  });
+
   window.addEventListener('keydown', (e) => {
     if (playing()) {
       // the arrows and space drive the car, they should not scroll the page
       if ([32, 37, 38, 39, 40].includes(e.keyCode)) e.preventDefault();
       return;
     }
+    if (licenceDialog.open) return;
     // the number keys follow the numbered menu, like the shortcuts on a CD menu
     if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || e.defaultPrevented) return;
     const link = document.querySelector(`.tabs a[data-key="${CSS.escape(e.key)}"]`);

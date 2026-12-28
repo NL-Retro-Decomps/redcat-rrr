@@ -13,6 +13,11 @@ endif()
 
 add_compile_options(-Wall -Wextra -Wno-unused-parameter)
 
+# Include the license and attribution files in every desktop build directory.
+configure_file(${CMAKE_SOURCE_DIR}/../LICENSE ${CMAKE_BINARY_DIR}/LICENSE COPYONLY)
+configure_file(${CMAKE_SOURCE_DIR}/../NOTICE.md ${CMAKE_BINARY_DIR}/NOTICE.md COPYONLY)
+configure_file(${CMAKE_SOURCE_DIR}/../LICENSES/MIT.txt ${CMAKE_BINARY_DIR}/LICENSES/MIT.txt COPYONLY)
+
 find_package(SDL2 REQUIRED)
 
 # REKEN.EXE from the original source: src/ as it is, on orig/'s stand-in for DOS and the PC.
