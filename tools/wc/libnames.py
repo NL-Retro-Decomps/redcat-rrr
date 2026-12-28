@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """libnames.py: names-file lines for every public of an OMF library module found in a program.
 
 usage: libnames.py PROG LIB [LIB ...] [--min N]

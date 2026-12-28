@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """vbatch.py: score a batch of edits to one function, compiled in its own module, fixups included.
 
 usage: vbatch.py NAME 0xADDR VARIANTS.py [--base FILE.c]

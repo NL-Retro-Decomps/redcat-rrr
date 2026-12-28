@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # Prepare a decomp.me scratch for one function: .work/scratch/<NAME>/ gets
 #   context.h   src/rrr.h as it is (the Context box)
 #   NAME.c      the function's text from its src/ module, or SRC.c if given (the Source box)
@@ -10,7 +13,7 @@
 # Prints the standalone score next to the in-module one: decomp.me compiles the function alone,
 # so a function whose bytes depend on its module scores differently there.
 set -eu
-[ $# -ge 2 ] || { sed -n 2,11p "$0"; exit 2; }
+[ $# -ge 2 ] || { sed -n 5,14p "$0"; exit 2; }
 root=$(cd "$(dirname "$0")/../.." && pwd)
 name=$1; addr=$2; py=$root/.work/venv/bin/python; T=$root/tools/wc
 out=$root/.work/scratch/$name; mkdir -p "$out/build"

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """tempmap.py: what C is behind a register-allocator conflict? (wcc386 10.5, in the emulator)
 
 usage: tempmap.py SRC.c FUNC [TARGET ...] [--sort K] [--depth D] [--all]

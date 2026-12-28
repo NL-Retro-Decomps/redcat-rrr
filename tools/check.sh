@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # Rebuild the four programs from src/ and compare them with the game's: every function, then the whole files.
 #
 #   tools/check.sh [--no-link]      --no-link: only the functions

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """cos_sin_init_frames.py: the sweep that matched cos_sin_init 0x13c34 (2 rows -> MATCH, 2026-11-27).
 
 usage: .work/venv/bin/python tools/wc/sweeps/cos_sin_init_frames.py

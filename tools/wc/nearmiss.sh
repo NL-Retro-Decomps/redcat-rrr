@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # nearmiss.sh: rank every near miss of src/check.sh by instruction diffs (fndiff.py), smallest first.
 # Prints "DIFFS 0xADDR name" lines; src/nearmiss.txt is built from this.
 # usage: tools/wc/nearmiss.sh [> .work/nm_ranked.txt]

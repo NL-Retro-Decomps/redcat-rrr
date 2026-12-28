@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """modmatch.py: find the modules of a program with Watcom debug info inside another LE program.
 
 usage: modmatch.py SRC.EXE DST.EXE [--min N] [--tsv] [--funcs]

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """Shared access to a loaded LE program (see leparse.py).
 
 Image('rrr') reads .work/le/rrr.{json,obj*.bin}, built by

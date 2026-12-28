@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """segcmp.py A.OBJ B.OBJ: do two objects agree, ignoring the bytes the linker fills?
 
 cmp/md5 on .OBJ files is useless across compiler builds: the OMF records and the fixup bytes differ

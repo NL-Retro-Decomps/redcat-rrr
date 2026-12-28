@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # Link INTRO.EXE from src/intro/, the src/lib/ modules in its version and the libraries, and compare
 # the whole file with the game's.
 #

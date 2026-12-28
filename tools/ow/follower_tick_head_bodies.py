@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """follower_tick 0x167aa head shapes for owprefix.py (2026-12-10): a holder m of n << 4 / n * 16 / n, then
 reassigned. 405 of the 1350 give the game's head under random OW orders:
   owprefix.py THIS follower_tick '98(ba00000000|bb..000000)*89(c6|c7|c3|c1|c2)(ba00000000|bb..000000)*48(ba00000000|bb..000000)*c1e[0-7]04' --upto e800000000 --samples 150

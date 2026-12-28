@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # Rebuild RRR.EXE with WLINK 10.6 and compare it with the original.
 #
 #   tools/link/link.sh OUTDIR [--obj FILE.OBJ@ADDR ...]   (OUTDIR created, never emptied)
@@ -10,7 +13,7 @@
 # `LINK: N of M file bytes identical`.
 set -eu
 cd "$(dirname "$0")/../.."
-[ $# -ge 1 ] || { sed -n 2,12p "$0"; exit 2; }
+[ $# -ge 1 ] || { sed -n 5,15p "$0"; exit 2; }
 out=$1; shift
 mkdir -p "$out"
 cp tools/link/RRR.LNK "$out/RRR.LNK"

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """owprefix.py: which spellings CAN give a piece of the game's code under some register order?
 
 usage: owprefix.py BODIES.py FUNC REGEX [--samples S] [--upto HEX]

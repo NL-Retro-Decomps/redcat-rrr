@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """owsweep.py: can ANY register-allocation order of a source shape give the game's bytes? (Open Watcom 2.0 model)
 
 usage: owsweep.py BODIES.py [K]

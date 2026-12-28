@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 // Ghidra headless post-script: apply names from analysis/<prog>_names.txt,
 // add function starts from analysis/<prog>_funcs.tsv that auto-analysis
 // missed, then write every function's decompilation to the output file.

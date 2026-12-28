@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """givereg.py: show, and force, WHICH register wcc386 10.5 gives each conflict (GiveBestReg), from inside the compiler.
 
 usage: givereg.py SRC.c FUNC [--force K=REG ...] [--try-all] [--jobs N]

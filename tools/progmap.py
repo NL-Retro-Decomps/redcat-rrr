@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """progmap.py: how much of a program's code do we already have? One owner for every byte of PROG's code object.
 
 usage: progmap.py PROG [--tsv OUT]      PROG: rrrmenu or intro (.work/iso/PROG.EXE, .work/le/PROG.*)

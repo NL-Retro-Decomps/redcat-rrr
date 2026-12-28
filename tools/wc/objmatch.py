@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """objmatch.py: compare the functions of a compiled OMF .OBJ with an LE program, function by function.
 
 usage: objmatch.py PROG FILE.OBJ [0xADDR ...]

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """rekenmatch.py: how much of REKEN.EXE our src/ already rebuilds.
 
 usage: rekenmatch.py [-v]      (after src/check.sh and src/reken/check.sh, whose objects it reads)

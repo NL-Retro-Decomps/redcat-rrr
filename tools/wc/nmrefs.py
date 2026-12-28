@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """nmrefs.py: check what a near miss POINTS AT, which fndiff.py cannot see (it prints addresses as @).
 
 usage: nmrefs.py PROG FILE.OBJ [-v] [NAME[=0xADDR] ...]   (no names: every open line of src/nearmiss.txt)

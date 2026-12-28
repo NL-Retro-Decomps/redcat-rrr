@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """vault.py: write the project's documentation and lessons learned as an Obsidian vault.
 
 usage: vault.py [OUTDIR]      (default ~/Documents/Knowledge/<project>)

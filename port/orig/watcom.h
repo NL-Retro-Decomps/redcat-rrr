@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 /* What the original source (src/) expects of Watcom C/C++ 10.5 and DOS, for a modern compiler.
    CMake puts this in front of every original file (-include), so src/ itself stays as it is.
    The other half is dospc.c (the PC's hardware) and dosfile.c (files and the C library). */

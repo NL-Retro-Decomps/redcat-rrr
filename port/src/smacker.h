@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 /* A Smacker 2 (SMK2) decoder, taken unchanged from the A2 Racer II port
  * (../a2, port/src/menu/msmacker.c), where it matches ffmpeg frame for
  * frame.  Here it plays the game's films: rrrintro.smk (INTRO.IMG, 320x200,

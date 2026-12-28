@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 /* The race's log for tools/check_race.py: linked into rrr (target race_trace) between the game and dospc.c, it
    writes down every picture, colour, sound and film the game asks for and, at each picture of the race, the state
    of everything that moves. A simple driver follows the route of one of the others, so that a race gets finished; the keys

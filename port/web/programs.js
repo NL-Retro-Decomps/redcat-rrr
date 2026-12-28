@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 // Runs the programs of the game in the page. Each is a module of its own (build.sh) and starts with clean memory,
 // as a DOS program does; `Module` is the one that runs now.
 //

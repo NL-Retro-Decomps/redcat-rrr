@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 /* Files and C library functions as the original expects them. Reading looks in the save directory
    first and then in the game's, whatever the drive, directory or case the game asks for; writing
    always goes to the save directory. */

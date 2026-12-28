@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 /* One of the original programs, from its own source (src/). CMakeLists.txt names it: ORIGINAL_NAME, and
    ORIGINAL_MAIN and ORIGINAL_RETURNS for its main() and what that returns.
      <program> [options] <game data dir> [the program's own options]

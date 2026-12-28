@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # Run Watcom 10.6's WLINK under Wine on a directive file.
 #
 #   tools/link/wlink.sh DIR FILE.LNK
@@ -6,7 +9,7 @@
 # DIR holds FILE.LNK and the objects it names (relative DOS names) and receives the output and
 # WLINK.OUT (the linker's messages). WC=<dir> picks another install (default 10.6, the game's linker).
 set -eu
-[ $# -ge 2 ] || { sed -n 2,7p "$0"; exit 2; }
+[ $# -ge 2 ] || { sed -n 5,10p "$0"; exit 2; }
 root=$(cd "$(dirname "$0")/../.." && pwd)
 wc=$(cd "${WC:-$root/.work/watcom/dos/C106/WATCOM}" && pwd); dir=$(cd "$1" && pwd); lnk=$2
 W=$(winepath -w "$wc" 2>/dev/null)

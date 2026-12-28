@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # Build (if needed) and play the game from a game directory: the CD root or the
 # installed C:\DAVILEX\RCREKEN (the one with RCS.IND, RC.IND and TRANS.DAT).
 #   port/play.sh <game data dir> [--race 1..23] [--fps N] [--scale N] [--fullscreen] [--save DIR] [/NI] [/NOMUSIC]

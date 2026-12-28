@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 /* motor: the game as MOTOR.EXE runs it. The programs do not call each other: each ends with a code that names
    the next one (MOTOR.EXE's dispatcher, file image 0x2ff). A program of its own each time, because the
    originals count on starting with clean variables.

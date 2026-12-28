@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """libmatch.py: which modules of a Watcom (OMF) library occur in an LE program's code, byte for byte.
 
 usage: libmatch.py [-l] PROG LIB [LIB ...]   PROG: a program loaded by tools/le/leparse.py (.work/le/PROG.*)

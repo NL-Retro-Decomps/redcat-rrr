@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # Decompile a whole LE program with Ghidra headless into .work/ghidra/<prog>.c
 # (names from analysis/<prog>_names.txt applied; one "// ==== addr name"
 # header per function, so grep and sed can find them).

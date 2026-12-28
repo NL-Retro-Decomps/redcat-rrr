@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """wccemu.py: run Watcom C 10.5/10.6 wcc386 (BINW/WCC386.EXE) in the unicorn CPU emulator, without Wine or DOS.
 
 usage: wccemu.py [--exe WCC386.EXE] [--root DIR] [--trace-dos] -- ARGS...

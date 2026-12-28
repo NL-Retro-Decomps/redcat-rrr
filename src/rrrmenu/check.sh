@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # Compile RRRMENU.EXE's own modules (src/rrrmenu/*.c, sharing src/rrrmenu/rrrmenu.h) and Davilex's form
 # library (src/lib/form/*.c, form.h: of the four programs only RRRMENU has it) with the game's compiler
 # and options (Watcom C/C++ 10.5, -3r -s -ox; MATCHING.md) and compare every function, fixup target

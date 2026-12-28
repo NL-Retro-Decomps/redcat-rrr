@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """Race tilesets (track1.img, track2.img) and maps (trackNx.map).
 
 Tileset:  u16 count; u8 tile[count][40][32]; u8 palette[768] (6-bit VGA).

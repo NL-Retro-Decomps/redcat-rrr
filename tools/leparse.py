@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """Linear Executable (LE, DOS/4GW) loader.
 
 Reads the LE image embedded in a bound Watcom executable (RRR.EXE, REKEN.EXE,

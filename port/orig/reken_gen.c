@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 /* reken_gen: the sum generators and the prize choice of the original source, without a screen, a
    line per seed:
      reken_gen gen <type 0..3> <level 0..5> <seed> <count>

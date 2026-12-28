@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """libargs.py: take library modules out of their libraries and print blob.py's arguments for them.
 
 usage: libargs.py OUTDIR < libs.args

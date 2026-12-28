@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """fncompare.py: our compiled .OBJ function next to the game's, aligned instruction by instruction.
 
 usage: fncompare.py PROG NAME 0xSTART 0xEND [FILE.OBJ] [--dump]

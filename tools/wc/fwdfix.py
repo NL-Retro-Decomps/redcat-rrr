@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """fwdfix.py: put an assembled object's forward references first, as Davilex's assembler did.
 
 usage: fwdfix.py FILE.OBJ     (rewritten in place; wasm.sh runs it)

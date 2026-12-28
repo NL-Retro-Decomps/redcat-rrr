@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 # Compile each module of src/ (src/*.c, sharing src/rrr.h, and the Davilex library modules in src/lib/*.c) with the game's compiler and options
 # (Watcom C/C++ 10.5, -3r -s -ox; MATCHING.md), and the .asm files with WASM, into .work/src/<MODULE>.OBJ, and compare every function
 # with RRR.EXE (addresses from data/rrr_names.txt by name), then the fixup

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The redcat-rrr contributors
+# Additional attribution term under GPL section 7(b): see NOTICE.md
 """srcplace.py: which src/ objects can be linked as themselves, and their blob.py --obj arguments.
 
 usage: srcplace.py FILE.OBJ ...     (check.sh leaves them in .work/src)

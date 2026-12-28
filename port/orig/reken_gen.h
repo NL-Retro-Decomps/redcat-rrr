@@ -1,3 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 The redcat-rrr contributors
+ * Additional attribution term under GPL section 7(b): see NOTICE.md
+ */
 /* reken_gen's own names for the two functions that let the pupil play: their definitions are put
    aside and their calls go to the test. handlemodule3(void) and handlemodule4(int n) are the
    definitions, handlemodule3() and handlemodule4(i) the calls. */
