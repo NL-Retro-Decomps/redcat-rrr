@@ -1,4 +1,9 @@
+<div align="center">
+
 # RedCat's Razende Rekenrace
+
+[![CI](https://github.com/NL-Retro-Decomps/redcat-rrr/actions/workflows/ci.yml/badge.svg)](https://github.com/NL-Retro-Decomps/redcat-rrr/actions/workflows/ci.yml)
+[![License: GPL-3.0-or-later](https://img.shields.io/badge/License-GPL--3.0--or--later-blue.svg)](LICENSE)
 
 <!-- status -->
 | Matching | Port | Progress |
@@ -6,9 +11,12 @@
 | 100%: all four programs rebuild to the original files | [Play in the browser](https://redcat-rrr.beroports.nl/) | [All functions](https://nl-retro-decomps.github.io/redcat-rrr/progress/RRRPROGRESS.HTML) |
 <!-- /status -->
 
-**The game is not included.** You need your own copy of the CD. Nothing here changes or redistributes the original files.
+<img src="docs/media/cover.jpg" width="220" alt="The original Dutch box cover: RedCat, Brutus and Snitch above the title, and a sum, 2 x 3 = 6, in the desert">
 
-<img src="docs/media/cover.jpg" align="right" width="200" alt="The original Dutch box cover: RedCat, Brutus and Snitch above the title, and a sum, 2 x 3 = 6, in the desert">
+</div>
+
+> [!IMPORTANT]
+> **The game is not included.** You need your own copy of the CD. Nothing here changes or redistributes the original files.
 
 A study of the 1996 DOS game **RedCat's Razende Rekenrace** (Davilex), a
 racing game for primary-school arithmetic: its source in C, rebuilt to the same
@@ -18,8 +26,6 @@ The research half is notes on how the original works, worked out from its
 executables (Watcom C, DOS/4GW) and its data, and from experiments with it
 running under DOSBox-X. Each finding records the code addresses it rests on
 and how sure it is.
-
-<br clear="right">
 
 https://github.com/user-attachments/assets/6091e985-7128-40d6-9f09-71411d5b0582
 
@@ -65,6 +71,30 @@ port/web/serve.sh    # then open http://localhost:8080/game.html
 
 The page asks for your game folder (the CD or the installed game) once and
 keeps the files it needs in the browser's storage.
+
+## How it works
+
+The C in `src/` builds both the byte-exact 1996 DOS executables and the cross-platform port:
+
+```mermaid
+flowchart LR
+    SRC["src/ (C source)"]
+
+    subgraph Matching["Matching build"]
+        WC["Watcom C/C++ 10.5 & 10.6 (Wine)"]
+        EXES["RRR, REKEN, RRRMENU & INTRO (100% identical)"]
+        WC --> EXES
+    end
+
+    subgraph Port["Port (port/ + SDL2)"]
+        LIN["Linux"]
+        WEB["Browser (Emscripten / Wasm)"]
+    end
+
+    SRC --> WC
+    SRC --> LIN
+    SRC --> WEB
+```
 
 ## Matching decompilation
 
@@ -120,7 +150,8 @@ display: keys, screenshots, memory and save states; see
 [`docs/reference/runtime-dosbox.md`](docs/reference/runtime-dosbox.md).
 The tools need Python 3 with `capstone`, and some `unicorn`.
 
-## Setup
+<details>
+<summary><strong>Setup (for building the matching decompilation)</strong></summary>
 
 For the port you need CMake, a C compiler and SDL2, and nothing below.
 
@@ -138,6 +169,8 @@ tools/setup.sh      # says what is still missing, and checks that your version o
 
 [`docs/reference/runtime-dosbox.md`](docs/reference/runtime-dosbox.md) has the setup for running the original in DOSBox-X, and
 [`docs/MATCHING.md`](docs/MATCHING.md) the one for the permuter.
+
+</details>
 
 ## Layout
 
@@ -161,13 +194,16 @@ The functions are done; the port and the readability of the source are not. [`CO
 
 Each finding in the notes is labelled CONFIRMED, STRONGLY SUPPORTED, LIKELY or SPECULATIVE. An inference is never presented as fact.
 
-## Credits
+<details>
+<summary><strong>Credits</strong></summary>
 
 - The game: Davilex Software BV, 1996. The cover image is from MobyGames.
 - [decomp-permuter](https://github.com/simonlindholm/decomp-permuter) by Simon Lindholm found the last instructions of many functions.
 - The Watcom matching projects whose notes helped are listed in [`docs/MATCHING.md`](docs/MATCHING.md), section 9.
 - [Capstone](https://www.capstone-engine.org) and [Unicorn](https://www.unicorn-engine.org) disassemble and run the original's code.
 - The page uses the fonts [Barlow](https://github.com/jpt/barlow) and [Bungee](https://github.com/djrrb/Bungee).
+
+</details>
 
 ## License
 
