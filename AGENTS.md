@@ -80,3 +80,7 @@ src/check.sh -v                 # RRR.EXE's functions, with the bytes that diffe
 - Keep it small, and commit each finished step.
 - Say in the description that an assistant helped, what you ran, and what it printed.
 - Do not upload the game's code or data anywhere. If a step needs that, or a login, leave it to the person.
+
+## Grinding and improving the permuter
+
+This repository uses the shared permuter in `NL-Retro-Decomps/grind-machine` via [grind.toml](grind.toml) — do not add a separate permuter here. When you close a near-miss by hand with a general compiler-steering rewrite that `grind` missed (not a struct fix or semantic bug), note it under `### Permuter idea` in your PR description or open a *Permuter trick* issue on `NL-Retro-Decomps/grind-machine`. See [PERMUTER.md](https://github.com/NL-Retro-Decomps/.github/blob/main/docs/PERMUTER.md).
