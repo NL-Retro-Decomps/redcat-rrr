@@ -150,8 +150,10 @@ display: keys, screenshots, memory and save states; see
 [`docs/reference/runtime-dosbox.md`](docs/reference/runtime-dosbox.md).
 The tools need Python 3 with `capstone`, and some `unicorn`.
 
+## Setup
+
 <details>
-<summary><strong>Setup (for building the matching decompilation)</strong></summary>
+<summary>Setup (for building the matching decompilation)</summary>
 
 For the port you need CMake, a C compiler and SDL2, and nothing below.
 
@@ -194,8 +196,10 @@ The functions are done; the port and the readability of the source are not. [`CO
 
 Each finding in the notes is labelled CONFIRMED, STRONGLY SUPPORTED, LIKELY or SPECULATIVE. An inference is never presented as fact.
 
+## Credits
+
 <details>
-<summary><strong>Credits</strong></summary>
+<summary>Credits</summary>
 
 - The game: Davilex Software BV, 1996. The cover image is from MobyGames.
 - [decomp-permuter](https://github.com/simonlindholm/decomp-permuter) by Simon Lindholm found the last instructions of many functions.
